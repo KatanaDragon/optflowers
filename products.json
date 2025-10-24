@@ -1,0 +1,5 @@
+[
+  { "name": "Розы", "price": 50, "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93" },
+  { "name": "Тюльпаны", "price": 40, "image": "https://images.unsplash.com/photo-1470163395405-d2b80e7450ed" },
+  { "name": "Хризантемы", "price": 35, "image": "https://images.unsplash.com/photo-1589912535808-939e1e35cb72" }
+]
